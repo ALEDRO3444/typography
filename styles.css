@@ -1,0 +1,102 @@
+/* ---------------------- */
+/*      ESTILO GLOBAL     */
+/* ---------------------- */
+
+body {
+    margin: 0;
+    font-family: "Inter", Arial, sans-serif;
+    line-height: 1.6;
+    background: #000;
+    color: #1a1a1a;
+}
+
+/* Fondo con imagen de la Segunda Guerra Mundial */
+.background-overlay {
+    background-image: url("https://elordenmundial.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/08/segunda-guerra-mundial-lecciones-historia-geopolitica-.jpg.webp");
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.4);
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+
+/* ---------------------- */
+/*       CONTENEDOR       */
+/* ---------------------- */
+
+.content-card {
+    max-width: 850px;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px 50px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(6px);
+}
+
+/* ---------------------- */
+/*     TIPOGRAFÍA FLUIDA  */
+/* ---------------------- */
+
+.title {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    text-align: center;
+    color: #003c67;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: clamp(0.9rem, 2vw, 1.3rem);
+    text-align: center;
+    color: #005e8a;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: clamp(1.1rem, 2.5vw, 1.7rem);
+    color: #004c5e;
+    margin-top: 35px;
+}
+
+p {
+    font-size: clamp(0.9rem, 1.5vw, 1.1rem);
+}
+
+/* Línea decorativa */
+.separator {
+    height: 2px;
+    width: 60%;
+    margin: 20px auto;
+    border: none;
+    background: #007ea7;
+}
+
+/* ---------------------- */
+/*        BLOCKQUOTE      */
+/* ---------------------- */
+
+blockquote {
+    margin: 25px 0;
+    padding: 18px 22px;
+    background: #e0f4ff;
+    border-left: 5px solid #0091c7;
+    border-radius: 8px;
+    font-style: italic;
+    color: #003a50;
+}
+
+/* ---------------------- */
+/*       RESPONSIVE       */
+/* ---------------------- */
+
+@media (max-width: 600px) {
+    .content-card {
+        padding: 25px;
+        margin: 20px;
+    }
+
+    .separator {
+        width: 80%;
+    }
+}
